@@ -1,0 +1,4 @@
+vlado@DESKTOP-HTPG2JU MINGW64 /d/GitRepo/tmp (master)
+$ git clone https://github.com/1pelmeshik1/GitTest2.git test2
+Cloning into 'test2'...
+warning: You appear to have cloned an empty repository.
